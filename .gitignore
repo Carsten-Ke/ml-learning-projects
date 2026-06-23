@@ -1,0 +1,17 @@
+# Data (often too large for git)
+data/raw/
+data/processed/
+*.csv
+*.xlsx
+
+# Notebook artifacts
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pkl          ← or keep small models, your choice
+
+# Environment
+.env
+venv/
