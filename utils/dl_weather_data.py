@@ -37,6 +37,7 @@ if args.start > args.end:
     parser.error(f"Start date ({args.start}) must be before end date ({args.end})")
 
 # Get daily data & perform interpolation
+ms.config.block_large_requests = False
 ts = ms.hourly(ms.Station(id=args.station), args.start, args.end)
 df = ts.fetch()
 
